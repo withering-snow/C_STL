@@ -1,0 +1,6 @@
+.idea/
+.vscode/
+.obsidian/
+
+cmake-build-debug/
+build/
